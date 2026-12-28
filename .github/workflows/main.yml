@@ -7,3 +7,9 @@ jobs:
     steps:
       - name: Print greeting
         run: echo "Hello World from LabEx"
+
+      - name: Print User
+        run: echo ${{ github.actor }}
+
+      - name: Print repository
+        run: echo ${{ github.repository }}
